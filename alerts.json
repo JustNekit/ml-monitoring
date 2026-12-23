@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LowF1",
+          "instance": "exporter:9814",
+          "job": "titanic",
+          "severity": "warning"
+        },
+        "annotations": {},
+        "state": "firing",
+        "activeAt": "2026-12-22T09:41:21.613024368Z",
+        "value": "6.024096385542169e-01"
+      }
+    ]
+  }
+}

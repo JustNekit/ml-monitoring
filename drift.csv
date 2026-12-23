@@ -1,0 +1,8 @@
+feature,test,p,drift
+age,K-S p_value,4.4486312400657616e-14,True
+fare,K-S p_value,0.539629634381885,False
+parch,chi-square p_value,0.9266877444618242,False
+pclass,chi-square p_value,0.050685473747578966,False
+sex,Z-test p_value,0.0018699651067464185,True
+sibsp,K-S p_value,0.9999818928222479,False
+survived,Z-test p_value,2.0739155881521754e-07,True

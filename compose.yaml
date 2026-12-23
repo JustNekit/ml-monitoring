@@ -1,0 +1,9 @@
+services:
+  exporter:
+    image: python:3.11-slim
+    volumes: ["./metrics.prom:/data/metrics.prom:ro"]
+    command: python -m http.server 9814 --directory /data
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes: ["./:/etc/prometheus:ro"]
+    ports: ["127.0.0.1:19094:9090"]

@@ -1,0 +1,3 @@
+# HELP titanic_f1 Current F1
+# TYPE titanic_f1 gauge
+titanic_f1 0.6024096385542169

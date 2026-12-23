@@ -1,0 +1,7 @@
+groups:
+  - name: quality
+    rules:
+      - alert: LowF1
+        expr: titanic_f1 < 0.65
+        for: 6s
+        labels: {severity: warning}
